@@ -12,7 +12,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/NeonShadowYT/HobbitStarverEdition?style=for-the-badge&logo=github&color=FFC107)](https://github.com/NeonShadowYT/HobbitStarverEdition/stargazers)
 [![GitHub followers](https://img.shields.io/github/followers/NeonShadowYT?style=for-the-badge&logo=github&label=Follow&color=282c34)](https://github.com/NeonShadowYT)
-![GitHub repo size](https://img.shields.io/github/repo-size/NeonShadowYT/HobbitStarverEdition?style=for-the-badge&logo=github&label=Size&color=282c34)
+[![GitHub repo size](https://img.shields.io/github/repo-size/NeonShadowYT/HobbitStarverEdition?style=for-the-badge&logo=github&label=Size&color=282c34)](https://github.com/NeonShadowYT/HobbitStarverEdition/releases/download/v1/Hobbit.2003.Starver.Edition.setup.exe)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Wh9EaFmdfa)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@NeonShadow-neon)
 [![Telegram](https://telegram-badge.vercel.app/api/telegram-badge?channelId=@voididea&style=for-the-badge&logo=telegram&logoColor=white&label=Telegram&labelColor=26A5E4&color=282c34)](https://t.me/voididea)
