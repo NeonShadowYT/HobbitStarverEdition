@@ -44,6 +44,14 @@ Also includes [![Multiplayer](https://img.shields.io/badge/Multiplayer-2d2f48?st
 > [!IMPORTANT]
 > One of the restored quests in 🛢️ Barrels out of Bonds does not yet have full Russian voiceover and localization. The community promises to add them in the future - otherwise, the version is fully playable.
 
+> [!NOTE]
+> **Game started in English but you want Russian?** The language is picked from your Windows locale, and only Russian locales map to Russian. To force Russian on any other locale, open `Common\i18n.txt` and, in the `[languages]` section below `0019 = RUS` / `0419 = RUS`, add your locale code:
+> ```ini
+> 0009 = RUS
+> 0409 = RUS
+> ```
+> (`0009`/`0409` - English, `0022` - Ukrainian, `0023` - Belarusian). You can find your locale code in PowerShell: `'{0:X4}' -f (Get-Culture).LCID`.
+
 > [!TIP]
 > Still in development to keep the game up-to-date and avoid re-downloading everything each time, use **[GitHub Desktop](https://central.github.com/deployments/desktop/desktop/latest/win32)**, add this repository using its URL, and click Fetch origin to update only the changed files.
 > This can also be used to help with development.
